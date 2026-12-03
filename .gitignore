@@ -1,0 +1,22 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Environment & Secrets
+.env
+.env.local
+.env.prod
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

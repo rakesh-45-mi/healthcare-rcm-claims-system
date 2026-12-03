@@ -1,0 +1,15 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: healthcare-rcm-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: healthcare_rcm
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD:-rcm_local_pass}
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:
